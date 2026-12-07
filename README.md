@@ -39,3 +39,13 @@ Não foi configurado um domínio personalizado. O domínio da Kriativa Essência
 ## Personalização
 
 O nome “Faxina com Cuidado” é um título provisório para apresentar o serviço. Textos, cores e título podem ser ajustados quando o nome escolhido para o trabalho estiver definido.
+
+
+## Paleta visual
+
+- Tea Green: `#6F8F72`
+- Moss: `#A7B88A`
+- Brown: `#765548`
+- Rice: `#F2E6C9`
+
+A identidade visual usa variações suaves dessas cores para superfícies, texto e estados de interação.
