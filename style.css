@@ -294,22 +294,24 @@ svg { display: block; }
 .quote-star { color: var(--coral); font-size: 30px; }
 .about-quote p { margin: 9px 0 17px; font: italic 20px/1.35 var(--serif); }
 .about-quote small { color: var(--muted); font-size: 7px; letter-spacing: .16em; }
-.cleaning-symbol {
+.decorative-symbol {
   position: absolute;
   z-index: 2;
   display: grid;
   place-items: center;
-  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+  color: var(--olive);
+  font-family: var(--serif);
+  font-weight: 400;
   line-height: 1;
   pointer-events: none;
   user-select: none;
-  filter: drop-shadow(0 3px 2px rgba(95, 101, 59, .10));
 }
-.symbol-broom { bottom: 18px; left: 22px; font-size: 66px; transform: rotate(-12deg); }
-.symbol-bubbles { top: 22px; right: 27px; font-size: 68px; transform: rotate(8deg); }
-.emoji-service-icon {
-  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
+.symbol-one { top: 42px; right: 54px; color: var(--terracotta); font-size: 48px; transform: rotate(12deg); }
+.symbol-two { bottom: 32px; left: 48px; color: var(--olive); font-size: 54px; transform: rotate(-12deg); }
+.text-symbol-icon {
+  font-family: var(--serif);
   font-size: 34px;
+  font-weight: 400;
   line-height: 1;
 }
 .about-copy h2, .section-heading h2, .faq-intro h2 {
@@ -607,9 +609,9 @@ svg { display: block; }
   .circle-one { width: 260px; }
   .circle-two { width: 205px; }
   .about-quote { width: 165px; min-height: 205px; }
-  .symbol-broom { bottom: 12px; left: 13px; font-size: 53px; }
-  .symbol-bubbles { top: 13px; right: 15px; font-size: 54px; }
-  .emoji-service-icon { font-size: 32px; }
+  .symbol-one { top: 24px; right: 29px; font-size: 39px; }
+  .symbol-two { bottom: 20px; left: 27px; font-size: 43px; }
+  .text-symbol-icon { font-size: 31px; }
   .about-quote p { font-size: 18px; }
   .about-copy h2, .section-heading h2, .faq-intro h2 { font-size: 36px; }
   .about-copy p { font-size: 12px; }
