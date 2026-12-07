@@ -1,10 +1,10 @@
-# Canto em Dia
+# Zelo & Lar
 
 ## Marca
-**Canto em Dia** — cuidado e limpeza para o seu lar.
+**Zelo & Lar** — cuidado e limpeza para o seu lar.
 
 
-Página de apresentação da marca **Canto em Dia**, para serviço de faxina a domicílio em **São Miguel dos Campos–AL**.
+Página de apresentação da marca **Zelo & Lar**, para serviço de faxina a domicílio em **São Miguel dos Campos–AL**.
 
 ## O que o site apresenta
 
@@ -42,7 +42,7 @@ Não foi configurado um domínio personalizado. O domínio da Kriativa Essência
 
 ## Personalização
 
-O nome “Canto em Dia” é um título provisório para apresentar o serviço. Textos, cores e título podem ser ajustados quando o nome escolhido para o trabalho estiver definido.
+O nome “Zelo & Lar” é um título provisório para apresentar o serviço. Textos, cores e título podem ser ajustados quando o nome escolhido para o trabalho estiver definido.
 
 
 ## Paleta visual
