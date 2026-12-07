@@ -491,7 +491,7 @@ svg { display: block; }
   .contact-panel { padding-inline: 6%; }
 }
 @media (max-width: 760px) {
-  .container { width: min(100% - 36px, 600px); }
+  .container { width: min(calc(100% - 36px), 600px); }
   .nav-wrap { min-height: 69px; }
   .brand-mark { width: 37px; height: 37px; }
   .brand-mark svg { width: 28px; height: 28px; }
