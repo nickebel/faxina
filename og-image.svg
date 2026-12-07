@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#eaf3eb"/>
+  <circle cx="1010" cy="300" r="315" fill="#204d46"/>
+  <circle cx="1010" cy="300" r="265" fill="none" stroke="#729889" stroke-width="1" opacity=".6"/>
+  <circle cx="1010" cy="300" r="220" fill="none" stroke="#729889" stroke-width="1" opacity=".45"/>
+  <path d="M1007 102 1037 240l138 60-138 32-30 140-32-140-137-32 137-60 32-138Z" fill="none" stroke="#e9f2e8" stroke-width="5" stroke-linejoin="round" opacity=".8"/>
+  <path d="m1120 105 12 34 35 12-35 12-12 34-12-34-35-12 35-12 12-34Z" fill="#d4a080"/>
+  <text x="90" y="145" fill="#c98063" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="6">ATENDIMENTO A DOMICÍLIO</text>
+  <text x="90" y="265" fill="#204d46" font-family="Georgia, serif" font-size="82">Mais leveza</text>
+  <text x="90" y="360" fill="#204d46" font-family="Georgia, serif" font-size="82">para a sua <tspan fill="#c98063" font-style="italic">casa.</tspan></text>
+  <path d="M92 415h65" stroke="#c98063" stroke-width="3"/>
+  <text x="90" y="470" fill="#5f7168" font-family="Arial, sans-serif" font-size="26">Faxina com cuidado</text>
+  <text x="90" y="520" fill="#5f7168" font-family="Arial, sans-serif" font-size="19">São Miguel dos Campos · Alagoas</text>
+</svg>
