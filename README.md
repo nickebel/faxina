@@ -43,9 +43,9 @@ O nome “Faxina com Cuidado” é um título provisório para apresentar o serv
 
 ## Paleta visual
 
-- Tea Green: `#6F8F72`
-- Moss: `#A7B88A`
-- Brown: `#765548`
-- Rice: `#F2E6C9`
+- Ochre: `#C9973E`
+- Terracotta: `#B85C38`
+- Olive: `#7A8450`
+- Milky Cream: `#F5EBD7`
 
-A identidade visual usa variações suaves dessas cores para superfícies, texto e estados de interação.
+O site usa variações suaves da paleta para superfícies, textos, ilustrações e estados de interação.
