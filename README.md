@@ -1,6 +1,6 @@
-# Faxina com Cuidado
+# Faxina com Marinalva
 
-Página de apresentação para serviço de faxina a domicílio em **São Miguel dos Campos–AL**.
+Página de apresentação do serviço de faxina a domicílio da **Marinalva**, em **São Miguel dos Campos–AL**.
 
 ## O que o site apresenta
 
@@ -38,7 +38,7 @@ Não foi configurado um domínio personalizado. O domínio da Kriativa Essência
 
 ## Personalização
 
-O nome “Faxina com Cuidado” é um título provisório para apresentar o serviço. Textos, cores e título podem ser ajustados quando o nome escolhido para o trabalho estiver definido.
+O nome “Faxina com Marinalva” é um título provisório para apresentar o serviço. Textos, cores e título podem ser ajustados quando o nome escolhido para o trabalho estiver definido.
 
 
 ## Paleta visual
