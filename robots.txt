@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nickebel.github.io/faxina/sitemap.xml
